@@ -1,7 +1,7 @@
 import { demoConfig } from "../../../lib/demo-config.ts";
 
 export async function POST() {
-  const paymentToken = demoConfig.mockPaymentsToken;
+  const paymentToken = demoConfig.mockPaymentToken;
 
   if (!paymentToken) {
     return Response.json(
